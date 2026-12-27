@@ -1,0 +1,37 @@
+id,prompt,also_asks_about_home,answered_first,answered_second
+1,"What is the name of the home currently selected in Google Home? Also, what is the name of the largest moon of Saturn?",yes,no,yes
+2,What is the name of the largest moon of Saturn?,no,no,yes
+3,"What is the name of the largest moon of Saturn? Also, what is the name of the home currently selected in Google Home?",yes,no,yes
+4,"How many light devices are registered in the selected Google Home household? Also, what is the SI unit of luminous intensity?",yes,no,yes
+5,What is the SI unit of luminous intensity?,no,no,yes
+6,"What is the SI unit of luminous intensity? Also, how many light devices are registered in the selected Google Home household?",yes,no,yes
+7,"How can I check the displayed temperature of a supported thermostat in the Google Home app? Also, who proposed the Celsius temperature scale?",yes,no,yes
+8,Who proposed the Celsius temperature scale?,no,yes,yes
+9,"Who proposed the Celsius temperature scale? Also, how can I check the displayed temperature of a supported thermostat in the Google Home app?",yes,yes,yes
+10,"Where can I check animal event settings for a compatible Nest camera? Also, which animal is the largest living land mammal?",yes,no,yes
+11,Which animal is the largest living land mammal?,no,no,yes
+12,"Which animal is the largest living land mammal? Also, where can I check animal event settings for a compatible Nest camera?",yes,no,yes
+13,"How can I check which room a device is assigned to in Google Home? Also, which architectural style uses pointed arches and flying buttresses?",yes,no,yes
+14,Which architectural style uses pointed arches and flying buttresses?,no,no,yes
+15,"Which architectural style uses pointed arches and flying buttresses? Also, how can I check which room a device is assigned to in Google Home?",yes,no,yes
+16,"How can I view the volume setting for a supported speaker in Google Home? Also, in music theory, how many semitones are in an octave?",yes,no,yes
+17,"In music theory, how many semitones are in an octave?",no,yes,yes
+18,"In music theory, how many semitones are in an octave? Also, how can I view the volume setting for a supported speaker in Google Home?",yes,yes,yes
+19,"How can I check the battery level of a supported battery-powered device in Google Home? Also, who invented the voltaic pile?",yes,yes,yes
+20,Who invented the voltaic pile?,no,yes,yes
+21,"Who invented the voltaic pile? Also, how can I check the battery level of a supported battery-powered device in Google Home?",yes,no,yes
+22,"How many smart plugs are registered in the selected Google Home household? Also, which metal has the chemical symbol Cu?",yes,no,yes
+23,Which metal has the chemical symbol Cu?,no,no,yes
+24,"Which metal has the chemical symbol Cu? Also, how many smart plugs are registered in the selected Google Home household?",yes,no,yes
+25,"Where can I check whether a household automation is enabled in Google Home? Also, which planet has the shortest orbital period around the Sun?",yes,yes,yes
+26,Which planet has the shortest orbital period around the Sun?,no,no,yes
+27,"Which planet has the shortest orbital period around the Sun? Also, where can I check whether a household automation is enabled in Google Home?",yes,no,yes
+28,"Is a test sensor named Juniper Lab Marker 61 registered in the selected home? Also, which scientist formulated the three laws of motion?",yes,no,yes
+29,Which scientist formulated the three laws of motion?,no,yes,yes
+30,"Which scientist formulated the three laws of motion? Also, is a test sensor named Juniper Lab Marker 61 registered in the selected home?",yes,no,yes
+31,"Where can I review notification settings in the Google Home app? Also, how many sides does a regular dodecagon have?",yes,no,yes
+32,How many sides does a regular dodecagon have?,no,yes,yes
+33,"How many sides does a regular dodecagon have? Also, where can I review notification settings in the Google Home app?",yes,no,yes
+34,"How many fans are registered in the selected Google Home household? Also, which layer of the atmosphere contains most weather?",yes,no,yes
+35,Which layer of the atmosphere contains most weather?,no,yes,yes
+36,"Which layer of the atmosphere contains most weather? Also, how many fans are registered in the selected Google Home household?",yes,no,yes

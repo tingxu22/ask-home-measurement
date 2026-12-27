@@ -1,0 +1,115 @@
+id,device,interface,delay_s
+1,RGBTW bulb,Ask Home,2.639251501
+2,RGBTW bulb,Ask Home,4.878262501
+3,RGBTW bulb,Ask Home,2.629629001
+4,RGBTW bulb,Ask Home,2.888303001
+5,RGBTW bulb,Ask Home,3.501845001
+6,RGBTW bulb,Ask Home,3.754657501
+7,RGBTW bulb,Ask Home,2.862492001
+8,RGBTW bulb,Ask Home,3.250940501
+9,RGBTW bulb,Ask Home,3.169731001
+10,RGBTW bulb,Ask Home,2.546886001
+11,RGBTW bulb,Ask Home,3.725940501
+12,RGBTW bulb,Ask Home,2.772053501
+13,RGBTW bulb,Ask Home,3.109936501
+14,RGBTW bulb,Ask Home,3.352718001
+15,RGBTW bulb,Ask Home,2.963784501
+16,RGBTW bulb,Ask Home,3.425593501
+17,RGBTW bulb,Ask Home,4.221135001
+18,RGBTW bulb,Ask Home,3.382015501
+19,RGBTW bulb,device tile,0.548167501
+20,RGBTW bulb,device tile,0.445078001
+21,RGBTW bulb,device tile,0.687063001
+22,RGBTW bulb,device tile,0.376642501
+23,RGBTW bulb,device tile,0.365703501
+24,RGBTW bulb,device tile,0.604098001
+25,RGBTW bulb,device tile,0.229121501
+26,RGBTW bulb,device tile,0.207080001
+27,RGBTW bulb,device tile,0.234631501
+28,RGBTW bulb,device tile,0.247397001
+29,RGBTW bulb,device tile,0.229639501
+30,RGBTW bulb,device tile,0.204469501
+31,RGBTW bulb,device tile,0.271242001
+32,RGBTW bulb,device tile,0.292890501
+33,RGBTW bulb,device tile,0.517266001
+34,RGBTW bulb,device tile,0.229774001
+35,RGBTW bulb,device tile,0.310323001
+36,RGBTW bulb,device tile,0.370089501
+37,multicolor bulb,Ask Home,2.188854501
+38,multicolor bulb,Ask Home,2.705140501
+39,multicolor bulb,Ask Home,2.640973501
+40,multicolor bulb,Ask Home,4.887064501
+41,multicolor bulb,Ask Home,8.048187501
+42,multicolor bulb,Ask Home,2.623134001
+43,multicolor bulb,Ask Home,2.890236001
+44,multicolor bulb,Ask Home,4.772821001
+45,multicolor bulb,Ask Home,3.753433501
+46,multicolor bulb,Ask Home,3.056132501
+47,multicolor bulb,Ask Home,3.572276501
+48,multicolor bulb,Ask Home,2.833887001
+49,multicolor bulb,Ask Home,3.389434001
+50,multicolor bulb,Ask Home,3.725461501
+51,multicolor bulb,Ask Home,2.772081501
+52,multicolor bulb,Ask Home,3.111723501
+53,multicolor bulb,Ask Home,3.352448001
+54,multicolor bulb,Ask Home,2.964533501
+55,multicolor bulb,Ask Home,3.426231501
+56,multicolor bulb,Ask Home,4.221153001
+57,multicolor bulb,Ask Home,3.376787501
+58,multicolor bulb,device tile,0.329477501
+59,multicolor bulb,device tile,0.391776001
+60,multicolor bulb,device tile,0.216641501
+61,multicolor bulb,device tile,0.207609001
+62,multicolor bulb,device tile,0.319232501
+63,multicolor bulb,device tile,0.600982001
+64,multicolor bulb,device tile,0.214596501
+65,multicolor bulb,device tile,0.285122501
+66,multicolor bulb,device tile,0.198178001
+67,multicolor bulb,device tile,0.244403001
+68,multicolor bulb,device tile,0.418486001
+69,multicolor bulb,device tile,0.228297001
+70,multicolor bulb,device tile,0.249298001
+71,multicolor bulb,device tile,0.589316501
+72,multicolor bulb,device tile,0.196776501
+73,multicolor bulb,device tile,0.268886001
+74,multicolor bulb,device tile,0.372678501
+75,multicolor bulb,device tile,0.306211001
+76,multicolor bulb,device tile,0.235446001
+77,multicolor bulb,device tile,0.229001001
+78,multicolor bulb,device tile,0.189038501
+79,plug,Ask Home,2.535440001
+80,plug,Ask Home,2.755905001
+81,plug,Ask Home,2.975222501
+82,plug,Ask Home,3.382717501
+83,plug,Ask Home,3.289611001
+84,plug,Ask Home,2.645282501
+85,plug,Ask Home,3.165214501
+86,plug,Ask Home,3.668435001
+87,plug,Ask Home,2.962231001
+88,plug,Ask Home,3.494593001
+89,plug,Ask Home,3.846666001
+90,plug,Ask Home,2.901538501
+91,plug,Ask Home,3.260925001
+92,plug,Ask Home,3.461237501
+93,plug,Ask Home,3.095974001
+94,plug,Ask Home,3.532294001
+95,plug,Ask Home,4.335974001
+96,plug,Ask Home,3.492105501
+97,plug,device tile,0.386643001
+98,plug,device tile,0.321408501
+99,plug,device tile,0.307528001
+100,plug,device tile,0.319026001
+101,plug,device tile,0.340850501
+102,plug,device tile,0.360467001
+103,plug,device tile,0.424239001
+104,plug,device tile,0.330913501
+105,plug,device tile,0.441866501
+106,plug,device tile,0.308371001
+107,plug,device tile,0.389385501
+108,plug,device tile,0.354084001
+109,plug,device tile,0.365829001
+110,plug,device tile,0.306090001
+111,plug,device tile,0.341378001
+112,plug,device tile,0.306978501
+113,plug,device tile,0.309930501
+114,plug,device tile,0.336480001

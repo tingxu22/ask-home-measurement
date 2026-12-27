@@ -1,0 +1,57 @@
+id,pair_type,ask_home_kB,device_tile_kB
+1,same target,23.021,
+2,same target,24.553,
+3,same target,25.987,10.641
+4,same target,27.393,12.981
+5,same target,31.849,13.964
+6,same target,34.322,6.513
+7,same target,36.308,6.745
+8,other,38.502,
+9,other,41.767,
+10,same target,42.306,0.615
+11,other,44.987,
+12,other,46.193,7.281
+13,same target,47.879,
+14,other,54.419,
+15,same target,56.344,
+16,other,60.796,
+17,other,60.091,6.052
+18,other,64.571,44.703
+19,other,63.039,46.354
+20,same target,65.945,46.082
+21,other,68.279,48.547
+22,other,70.723,45.782
+23,other,73.215,44.13
+24,other,75.394,44.565
+25,same target,76.982,44.29
+26,other,78.553,45.407
+27,other,80.594,46.305
+28,same target,81.376,44.646
+29,other,85.02,43.945
+30,other,86.33,44.235
+31,other,89.879,44.2
+32,other,92.977,45.446
+33,other,94.051,45.554
+34,other,96.336,45.455
+35,other,99.23,44.444
+36,other,99.948,44.427
+37,same target,102.298,50.735
+38,same target,100.43,50.537
+39,same target,101.921,53.075
+40,other,105.363,89.195
+41,same target,103.31,
+42,same target,104.042,4.21
+43,same target,102.52,1.05
+44,same target,103.663,
+45,same target,101.662,
+46,same target,101.329,
+47,same target,104.56,
+48,other,100.254,
+49,other,99.889,
+50,same target,97.548,
+51,same target,96.141,
+52,other,94.763,13.32
+53,same target,95.149,7.352
+54,same target,94.498,6.433
+55,same target,93.214,6.92
+56,same target,97.15,6.432
