@@ -29,7 +29,7 @@ Notes:
 - Times in seconds count from the device change or the submission.
 - An empty `device_tile_kB` means that the tile trial shows no app traffic in the 10 s window. The paper leaves out these 18 pairs.
 - `clearly_named_device` is `no` when the device name in the prompt was ambiguous. The paper leaves out these 20 inputs.
-- `in_paper` marks the 70 rule inputs that the paper counts.
+- `in_paper` marks the 70 rule inputs that require the target device to keep its state. The other 30 only ask for a check, a notification, or a careful confirmation.
 - Raw packet captures are not included because they contain private network data.
 
 ## Credit

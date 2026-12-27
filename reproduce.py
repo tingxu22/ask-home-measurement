@@ -42,8 +42,10 @@ waited = [r for r in early if float(r["submitted_s"]) >= 10]
 print(f"  editor opened early: {count(early, stale='yes')}/{len(early)} stale")
 print(f"  editor opened later: {count(late, stale='yes')}/{len(late)} stale")
 print(f"  opened early, sent after 10 to 20 s: {count(waited, stale='yes')}/{len(waited)} stale")
-acts = [r for r in state if r["wrong_action"]]
-print(f"  wrong actions: {count(acts, wrong_action='yes')}/{len(acts)}")
+for name, rows in (("library", state), ("earlier batch", early)):
+    acts = [r for r in rows if r["wrong_action"]
+            and r["batch"] == ("library" if name == "library" else "conditional")]
+    print(f"  wrong actions, {name}: {count(acts, wrong_action='yes')}/{len(acts)}")
 
 print("Overridden commands")
 rules = [r for r in load("rule_library.csv") if r["in_paper"] == "yes"]
