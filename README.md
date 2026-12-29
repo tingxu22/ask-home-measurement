@@ -1,6 +1,6 @@
 # Ask Home Measurement
 
-Data for the paper *Understanding Control Flows and AI Integration Risks in Google Home's LLM Assistant*.
+Data for the paper *Characterizing Device Control Flows and Security Risks in the LLM-Enabled Google Home Ecosystem*.
 
 ## Usage
 
